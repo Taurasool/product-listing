@@ -1,59 +1,34 @@
-# ProductListing
+# Product Listing Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.5.
+A simple Product Listing web application built using Angular as part of a frontend assignment.
 
-## Development server
+## Features
+- Product listing with image, name, price and description
+- Add to cart functionality
+- Cart summary with total, GST (18%) and grand total
+- Sort products by price (Low to High / High to Low)
+- Responsive UI
 
-To start a local development server, run:
+## Tech Stack
+- Angular 19
+- TypeScript
+- HTML, CSS
 
-```bash
-ng serve
-```
+## How to Run
+1. npm install
+2. ng serve
+3. Open http://localhost:4200
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Project Structure
+- components (product-list, cart)
+- services (cart.service)
 
-## Code scaffolding
+## Future Improvements
+- Quantity control in cart
+- Remove item from cart
+- Backend API integration
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Author
+Tauseef Rasool  
+Frontend Developer (Angular)  
+GitHub: https://github.com/Taurasool
