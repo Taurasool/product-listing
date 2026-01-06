@@ -1,0 +1,29 @@
+/* Header */
+.app-header {
+  padding: 15px 20px;
+  background: #1976d2;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-count {
+  font-size: 18px;
+}
+
+/* Page layout */
+.page-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Cart section */
+.cart-section {
+  max-width: 900px;
+  margin: 24px auto 60px; 
+  padding: 24px;
+  background: #f9fafb;
+  border-radius: 12px;
+}

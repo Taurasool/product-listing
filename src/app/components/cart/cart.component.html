@@ -1,0 +1,34 @@
+<div class="cart-wrapper">
+  <div class="cart-card">
+    <h2 class="cart-title">🛒 Your Cart</h2>
+
+    <div *ngIf="cartService.getCartItems().length === 0" class="empty-cart">
+      Your cart is empty.
+    </div>
+
+    <div class="cart-items">
+      <div
+        class="cart-row"
+        *ngFor="let item of cartService.getCartItems()"
+      >
+        <span class="item-name">{{ item.name }}</span>
+        <span class="item-price">₹{{ item.price }}</span>
+      </div>
+    </div>
+
+    <div class="cart-summary">
+      <div>
+        <span>Total</span>
+        <span>₹{{ getTotalPrice() }}</span>
+      </div>
+      <div>
+        <span>GST (18%)</span>
+        <span>₹{{ getGST() }}</span>
+      </div>
+      <div class="grand-total">
+        <span>Grand Total</span>
+        <span>₹{{ getGrandTotal() }}</span>
+      </div>
+    </div>
+  </div>
+</div>
